@@ -12,8 +12,8 @@ function App() {
       <BrowserRouter>
         <NavBar />
         <Routes>
-          <Route path="/" element={<HomePage />} />
-          <Route path="/game" element={<AddGamePage />} />
+          <Route path = "/" element={<HomePage />} />
+          <Route path = "/game" element={<AddGamePage />} />
         </Routes>
       </BrowserRouter>
     </>
